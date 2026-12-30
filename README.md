@@ -1,4 +1,4 @@
-# What Property Calculators
+# What Property
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-What Property Calculators is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://whatproperty.co.uk/
+What Property is a UK property investor toolkit made by What Property Ltd (registered in England & Wales no. 13019786, based in Durham). It finds UK property deals by investment goal (buy-to-let income, HMO, flip, BRRR, serviced accommodation, below-asking), checks any Rightmove, Zoopla or OnTheMarket listing against Land Registry, EPC and planning data, and researches local prices, rents and yields, alongside free calculators for stamp duty, rental yield and mortgages. It exposes its toolkit to AI assistants through two remote MCP servers listed in the MCP Registry: a signed-in What Property server and a no-sign-in What Property Calculators server.
+
+**Areas:** Company · Real Estate · Property Investment · United Kingdom · Calculators · MCP · AI Assistants · Property Data
+
+## What Property on APIs.io
+
+Everything profiled for What Property is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/whatproperty-co-uk/](https://apis.io/providers/whatproperty-co-uk/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [What Property MCP Server](https://apis.io/apis/whatproperty-co-uk/whatproperty-mcp/) — Signed-in remote MCP server (Streamable HTTP, OAuth with PKCE and dynamic client registration, or a personal Bearer token) that checks UK property deals,…
+- [What Property Calculators MCP Server](https://apis.io/apis/whatproperty-co-uk/whatproperty-calculators-mcp/) — No-sign-in remote MCP server (Streamable HTTP) exposing free UK property investment calculators, checked deals, area market figures, rent estimates, sold…
+- [What Property Pay-Per-Check Agent Endpoint](https://apis.io/apis/whatproperty-co-uk/agent-pay-per-check/) — HTTP endpoint for agents with no account - POST a listing URL to /api/agent/check, pay the 402 MPP challenge (1.50 GBP via a Stripe shared payment token),…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Examples (2)
+
+Example requests and responses.
+
+- [What Property Calculators Mcp Initialize](https://apis.io/examples/whatproperty-co-uk/whatproperty-co-uk-calculators-mcp-initialize/)
+- [What Property Calculators Mcp Tools List](https://apis.io/examples/whatproperty-co-uk/whatproperty-co-uk-calculators-mcp-tools-list/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [What Property Authentication](https://apis.io/security/whatproperty-co-uk/whatproperty-co-uk-authentication/)
+- [What Property Domain Security](https://apis.io/security/whatproperty-co-uk/whatproperty-co-uk-domain-security/)
+- [What Property Vulnerability Disclosure](https://apis.io/security/whatproperty-co-uk/whatproperty-co-uk-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [What Property Scopes](https://apis.io/scopes/whatproperty-co-uk/whatproperty-co-uk-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [What Property Plans Pricing](https://apis.io/plans/whatproperty-co-uk/whatproperty-co-uk-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [What Property Rate Limits](https://apis.io/rate-limits/whatproperty-co-uk/whatproperty-co-uk-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.whatproperty.co.uk/)
+- [Documentation](https://www.whatproperty.co.uk/docs/mcp)
+- [Pricing](https://www.whatproperty.co.uk/pricing)
+- [Sign up](https://www.whatproperty.co.uk/checkout?start=true)
+- [Support](https://www.whatproperty.co.uk/contact)
+- [Security](https://www.whatproperty.co.uk/privacy)
+- [Terms of service](https://www.whatproperty.co.uk/terms)
+- [Privacy policy](https://www.whatproperty.co.uk/privacy)
+- [GitHub](https://github.com/whatproperty)
+
+## API Evangelist rating
+
+**Kin Score 38.6** — thin · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 86.7 |
+| Contract quality | 7.8 |
+| Contract governance | 0.0 |
+| Operational transparency | 40.0 |
+| Developer ergonomics | 38.8 |
+| Access clarity | 59.1 |
+
+**Agent readiness 30.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | documented (partial credit) |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 38.9** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/whatproperty-co-uk/](https://apis.io/providers/whatproperty-co-uk/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for What Property: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/whatproperty-co-uk/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
